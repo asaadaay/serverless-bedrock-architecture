@@ -2,6 +2,8 @@
 # Serverless Bedrock Architecture
 Implementation of a secure serverless architecture for invoking text based models on Amazon Bedrock.
 
+![Architecture Diagram](architecture_diagram.png)
+
 ## Prerequisites
 - Enable access for a foundational model on Bedrock.
 
